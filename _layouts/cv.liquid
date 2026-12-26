@@ -4,5 +4,7 @@ layout: default
 <!-- _layouts/cv.html -->
 updated: winter 2026
 <div class="post">
-  <object data="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}#pagemode=none" width="750" height="1000" type="application/pdf"></object>
+  <object data="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}#pagemode=none" type="application/pdf" style="width: 100%; aspect-ratio: 8.5 / 11; height: auto">
+    <a href="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}">Open my CV (PDF)</a>
+  </object>
 </div>

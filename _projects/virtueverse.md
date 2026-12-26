@@ -2,7 +2,7 @@
 title: Orbiting the VirtueVerse
 description: a scenario-based game that introduces middle schoolers to virtue ethics in AI
 img: assets/img/virtueversetitle.png
-importance: 4
+importance: 5
 category: media lab
 links:
   - label: IDC 2026 paper

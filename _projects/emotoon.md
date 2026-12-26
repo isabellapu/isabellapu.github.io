@@ -2,7 +2,7 @@
 title: EmoToon
 description: a human-AI co-creativity tool to design emotional comic storyboards for non-artists
 img: assets/img/emotoon-sample.png
-importance: 3
+importance: 4
 category: media lab
 links:
   - label: ACII 2026 paper

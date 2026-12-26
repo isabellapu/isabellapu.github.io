@@ -8,17 +8,17 @@ middle_name:
 last_name: Pu
 email: ipu@media.mit.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Isabella Pu is a PhD student in the Personal Robots Group at the MIT Media Lab, studying how social robots and AI can help children create, learn, and connect.
 footer_text: >
   <br>
   <i>"And I say then I'm glad I dream<br>
   the fire is still alive"</i><br>
   —Louise Glück, "Song"
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: Isabella Pu, MIT Media Lab, Personal Robots Group, child-robot interaction, human-robot interaction, AI literacy, creativity
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🐼 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-url: https://isabellapu.github.io # the base hostname & protocol for your site
+url: https://isabellapu.com # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR

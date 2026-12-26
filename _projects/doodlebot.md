@@ -2,7 +2,7 @@
 title: Doodlebot
 description: a drawing robot for K-12 AI education, and a lens on how children think about robot authority
 img: assets/img/doodlebots-smiling.jpg
-importance: 2
+importance: 3
 category: media lab
 links:
   - label: HRI 2026 paper

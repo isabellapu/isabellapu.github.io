@@ -2,7 +2,7 @@
 title: Games for Learning How LLMs Work
 description: two games that show how large language models learn from data and generate text
 img: assets/img/publication_preview/games_llms.jpg
-importance: 7
+importance: 8
 category: media lab
 links:
   - label: CHI 2026 workshop paper

@@ -2,7 +2,7 @@
 title: A HeARTfelt Robot
 description: AI-powered social robot guided art discussion for social emotional learning in kids
 img: assets/img/publication_preview/heartfelt.png
-importance: 5
+importance: 6
 category: media lab
 links:
   - label: RO-MAN 2024 paper
